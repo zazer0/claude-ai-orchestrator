@@ -6,6 +6,26 @@ MVP Summary:
 - A minimal proof-of-concept script which proxies LLM requests through an Anthropic Chat plan.
 - Should create a standalone script which can achieve my goal.
 
+## Quickstart
+
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Export your Anthropic API key:
+   ```bash
+   export ANTHROPIC_API_KEY="sk-ant-..."
+   ```
+3. Run the proxy server:
+   ```bash
+   python proxy.py
+   ```
+4. Make a test request:
+   ```bash
+   curl -X POST http://localhost:8000/v1/chat/completions \
+     -H "Content-Type: application/json" \
+     -d '{"model":"claude-3-haiku-20240307","max_tokens":16,"messages":[{"role":"user","content":"Hello"}]}'
+   ```
 Context:
 - To understand how to write it, see this VERIFIED WORKING GH project repo - https://github.com/st1vms/unofficial-claude-api
 
