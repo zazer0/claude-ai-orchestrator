@@ -2,7 +2,7 @@
 
 ## Prerequisites
 - Python 3.10 or higher
-- A Claude.ai account with active session
+- A Claude.ai account with an active session
 
 ## Installation
 
