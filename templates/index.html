@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claude AI Orchestrator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Claude AI Chat</h1>
+            <button id="newChatBtn" class="new-chat-btn">New Chat</button>
+        </header>
+        
+        <div class="chat-container">
+            <div id="chatMessages" class="chat-messages">
+                <div class="welcome-message">
+                    <h2>Welcome to Claude AI Orchestrator</h2>
+                    <p>Click "New Chat" to start a conversation</p>
+                </div>
+            </div>
+            
+            <div class="input-container">
+                <textarea id="messageInput" 
+                          class="message-input" 
+                          placeholder="Type your message here..."
+                          rows="3"
+                          disabled></textarea>
+                <button id="sendBtn" class="send-btn" disabled>Send</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
